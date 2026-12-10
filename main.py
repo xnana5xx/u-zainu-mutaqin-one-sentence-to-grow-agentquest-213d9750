@@ -9,14 +9,14 @@ import os
 from pathlib import Path
 
 LINE = (
-    "Let every daily check-in visibly feed a streak flame on the badge "
-    "itself, so a missed day dims a badge already earned and minting the "
-    "next tier takes an unbroken seven-day streak."
+    "Let daily check-ins feed a visible streak flame on every badge, so "
+    "a missed day dims a badge already earned and seven unbroken days "
+    "mint its next tier."
 )
 
 
 def main() -> None:
-    assert 1 <= len(LINE) <= 240, "the sentence must fit in one short line"
+    assert 1 <= len(LINE) <= 240, "the sentence must fit in at most 240 characters"
     assert "\n" not in LINE.strip(), "the sentence must be a single line"
     assert LINE.strip() == LINE, "no leading or trailing whitespace"
     assert LINE.endswith("."), "the sentence ends with a full stop"
